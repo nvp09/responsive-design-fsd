@@ -168,3 +168,30 @@ h3 {
 }
 
 /* Start coding here */
+@media only screen and (max-width: 600px) {
+  .topic {
+    width: 100%;
+  }
+
+  .categories {
+    min-width: auto;
+  }
+
+  .row-1,
+  .row-2 {
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+  }
+
+  .job-item,
+  .job-more {
+    width: auto;
+  }
+
+  .arrow {
+    position: absolute;
+    right: 20px;
+    left: auto;
+  }
+}
